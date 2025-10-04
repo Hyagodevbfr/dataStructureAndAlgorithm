@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01. BasicDataStructures", "01. BasicDataStructures", "{FCAB9F0C-1183-D67B-A8C2-5C315A9BC920}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Arrays", "Arrays", "{7A51CEA2-016D-6D77-5009-3784A877B748}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Examples", "Examples", "{5C520D30-660C-5F69-FC93-25F695A112D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arrays", "01. BasicDataStructures\Arrays\Examples\Arrays\Arrays.csproj", "{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7A51CEA2-016D-6D77-5009-3784A877B748} = {FCAB9F0C-1183-D67B-A8C2-5C315A9BC920}
+		{5C520D30-660C-5F69-FC93-25F695A112D5} = {7A51CEA2-016D-6D77-5009-3784A877B748}
+		{3950BAF0-FCBF-5B85-C4B1-BE1017F0A90C} = {5C520D30-660C-5F69-FC93-25F695A112D5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEC7929B-E03E-4455-987B-969273F151E0}
+	EndGlobalSection
+EndGlobal
